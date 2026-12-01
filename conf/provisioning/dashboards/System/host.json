@@ -460,7 +460,7 @@
         "y": 11
       },
       "id": 3,
-      "interval": ">5s",
+      "interval": "5s",
       "links": [],
       "options": {
         "legend": {
@@ -674,7 +674,7 @@
         "y": 18
       },
       "id": 5,
-      "interval": ">5s",
+      "interval": "5s",
       "links": [],
       "options": {
         "legend": {
@@ -882,7 +882,7 @@
         "y": 25
       },
       "id": 6,
-      "interval": ">5s",
+      "interval": "5s",
       "links": [],
       "options": {
         "legend": {

@@ -135,6 +135,20 @@ filtering table, although the agent emits five latency kinds (`CreateToOffer`, `
 `MsgFiltering`, `MsgPreProc`, `MsgProcessing`). Someone cloned the panel to make the filtering one and
 never changed the title or the `WHERE`. A customer spotted the duplicate before we did.
 
+### 6. The `>` that only one Grafana forgave (RUMI-530)
+
+51 panels set their minimum interval as `">10s"`, `"> 120s"` and the like. A customer imported the
+dashboards into their own Grafana 12.2 and every one of those panels failed with "Invalid interval
+string". Our 10.1 had never complained, because its `intervalToMs` matched the interval with an
+*unanchored* regex (`/(-?\d+(?:\.\d+)?)(ms|[Mwdhmsy])/`), so it quietly read `">10s"` as `10s`. Grafana
+12 anchored the regex (`/^.../`), and the `>` became fatal. The prefix never meant anything here: a
+panel's min interval is already a lower bound, and the InfluxDB backend uses the computed `intervalMs`,
+never the panel string. The fix dropped the `>` (and the space after it) everywhere.
+
+*Lesson:* "it works" on a lenient parser is not "it's valid". The dashboards ship standalone too, so
+they have to load on the Grafana the *customer* runs, not just the one we bundle. When in doubt, check
+the field against the newest Grafana's parser as well as ours.
+
 ## How to verify a dashboard change (the recipe that worked)
 
 1. Build the image (or overlay `conf/` on the last release for a quick local check — the last
@@ -159,6 +173,8 @@ never changed the title or the `WHERE`. A customer spotted the duplicate before 
 - **The repo's husky hooks need `node_modules`.** For a conf-only commit without a JS install, the hooks
   cannot run; be deliberate about that.
 - **Hetzner and Civo monitors run `:latest`.** Pushing `latest` is a release for them.
+- **Write a panel's min interval as a bare duration (`10s`), never `>10s`.** Grafana 12 rejects the
+  prefix; 10.1 only ignores it (RUMI-530).
 - **The RHEL 7.9 branches lag.** Fixes on `rumi-monitor-release-10.1.1` do not reach them on their own.
 
 ## How good engineers approached this
