@@ -1819,7 +1819,7 @@
             "y": 3
           },
           "id": 13,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -2320,7 +2320,7 @@
             "y": 15
           },
           "id": 14,
-          "interval": "> 5m",
+          "interval": "5m",
           "links": [],
           "options": {
             "cellHeight": "md",

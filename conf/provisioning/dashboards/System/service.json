@@ -110,7 +110,7 @@
         "y": 1
       },
       "id": 21,
-      "interval": ">20s",
+      "interval": "20s",
       "links": [],
       "maxDataPoints": 100,
       "options": {
@@ -248,7 +248,7 @@
         "y": 1
       },
       "id": 22,
-      "interval": ">20s",
+      "interval": "20s",
       "links": [],
       "maxDataPoints": 100,
       "options": {
@@ -361,7 +361,7 @@
         "y": 1
       },
       "id": 25,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "maxDataPoints": 100,
       "options": {
@@ -2055,7 +2055,7 @@
       },
       "hideTimeOverride": false,
       "id": 1,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -2404,7 +2404,7 @@
       },
       "hideTimeOverride": false,
       "id": 3,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -2560,7 +2560,7 @@
         "y": 23
       },
       "id": 27,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -2786,7 +2786,7 @@
         "y": 23
       },
       "id": 130,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -3064,7 +3064,7 @@
         "y": 31
       },
       "id": 184,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -3302,7 +3302,7 @@
         "y": 31
       },
       "id": 28,
-      "interval": ">10s",
+      "interval": "10s",
       "links": [],
       "options": {
         "legend": {
@@ -3838,7 +3838,7 @@
             "y": 5
           },
           "id": 72,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -4174,7 +4174,7 @@
             "y": 10
           },
           "id": 71,
-          "interval": ">15s",
+          "interval": "15s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -4369,7 +4369,7 @@
           },
           "hideTimeOverride": false,
           "id": 182,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -4522,7 +4522,7 @@
             "y": 6
           },
           "id": 183,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -5028,7 +5028,7 @@
             "y": 14
           },
           "id": 5,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -5199,7 +5199,7 @@
             "y": 7
           },
           "id": 18,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -5304,7 +5304,7 @@
             "y": 7
           },
           "id": 24,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -5409,7 +5409,7 @@
             "y": 7
           },
           "id": 16,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -6153,7 +6153,7 @@
             "y": 11
           },
           "id": 54,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -6374,7 +6374,7 @@
             "y": 19
           },
           "id": 58,
-          "interval": ">60s",
+          "interval": "60s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -7469,7 +7469,7 @@
             "y": 31
           },
           "id": 62,
-          "interval": "> 120s",
+          "interval": "120s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -8490,7 +8490,7 @@
             "y": 43
           },
           "id": 59,
-          "interval": "> 120s",
+          "interval": "120s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -9621,7 +9621,7 @@
             "y": 55
           },
           "id": 117,
-          "interval": "> 120s",
+          "interval": "120s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -10972,7 +10972,7 @@
             "y": 76
           },
           "id": 14,
-          "interval": ">15s",
+          "interval": "15s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -11294,7 +11294,7 @@
             "y": 14
           },
           "id": 76,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -11486,7 +11486,7 @@
             "y": 20
           },
           "id": 73,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -11744,7 +11744,7 @@
             "y": 27
           },
           "id": 167,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -12001,7 +12001,7 @@
             "y": 34
           },
           "id": 180,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -12258,7 +12258,7 @@
             "y": 41
           },
           "id": 181,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -12523,7 +12523,7 @@
             "y": 48
           },
           "id": 168,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -12735,7 +12735,7 @@
             "y": 55
           },
           "id": 75,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -13021,7 +13021,7 @@
             "y": 68
           },
           "id": 74,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -13189,7 +13189,7 @@
             "y": 9
           },
           "id": 93,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -13322,7 +13322,7 @@
             "y": 9
           },
           "id": 94,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -13456,7 +13456,7 @@
             "y": 9
           },
           "id": 35,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -13589,7 +13589,7 @@
             "y": 9
           },
           "id": 38,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -13722,7 +13722,7 @@
             "y": 9
           },
           "id": 91,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -13855,7 +13855,7 @@
             "y": 9
           },
           "id": 92,
-          "interval": ">30s",
+          "interval": "30s",
           "links": [],
           "maxDataPoints": 100,
           "options": {
@@ -14011,7 +14011,7 @@
           },
           "hideTimeOverride": false,
           "id": 272,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -14235,7 +14235,7 @@
           },
           "hideTimeOverride": false,
           "id": 104,
-          "interval": ">10s",
+          "interval": "10s",
           "links": [],
           "options": {
             "legend": {
@@ -15111,7 +15111,7 @@
             "y": 29
           },
           "id": 11,
-          "interval": ">5s",
+          "interval": "5s",
           "links": [],
           "options": {
             "cellHeight": "sm",
@@ -15296,7 +15296,7 @@
             "y": 13
           },
           "id": 88,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -15437,7 +15437,7 @@
             "y": 13
           },
           "id": 55,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -15579,7 +15579,7 @@
             "y": 23
           },
           "id": 196,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -20788,7 +20788,7 @@
             "y": 80
           },
           "id": 119,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -20926,7 +20926,7 @@
             "y": 87
           },
           "id": 154,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
@@ -21072,7 +21072,7 @@
             "y": 87
           },
           "id": 118,
-          "interval": ">20s",
+          "interval": "20s",
           "links": [],
           "options": {
             "legend": {
